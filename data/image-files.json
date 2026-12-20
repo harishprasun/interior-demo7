@@ -1,0 +1,3875 @@
+[
+ {
+  "key": "living-arched-windows",
+  "alt": "Warm living room with arched windows and timber ceiling beams",
+  "categories": [
+   "living",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.75,
+  "native": {
+   "640": {
+    "file": "living-arched-windows-640.webp",
+    "w": 640,
+    "h": 853
+   },
+   "1280": {
+    "file": "living-arched-windows-1280.webp",
+    "w": 1280,
+    "h": 1707
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-arched-windows-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-arched-windows-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-arched-windows-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-ribbon-window",
+  "alt": "Living room with a long ribbon window and low lounge seating",
+  "categories": [
+   "living",
+   "hero"
+  ],
+  "source": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.8957,
+  "native": {
+   "640": {
+    "file": "living-ribbon-window-640.webp",
+    "w": 640,
+    "h": 338
+   },
+   "1280": {
+    "file": "living-ribbon-window-1280.webp",
+    "w": 1280,
+    "h": 675
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-ribbon-window-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-ribbon-window-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-ribbon-window-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-wood-feature",
+  "alt": "Open living space with a timber feature wall and kitchen beyond",
+  "categories": [
+   "living",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4706,
+  "native": {
+   "640": {
+    "file": "living-wood-feature-640.webp",
+    "w": 640,
+    "h": 435
+   },
+   "1280": {
+    "file": "living-wood-feature-1280.webp",
+    "w": 1280,
+    "h": 870
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-wood-feature-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-wood-feature-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-wood-feature-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-yellow-chair",
+  "alt": "Minimal living corner with a mustard armchair and framed art",
+  "categories": [
+   "living",
+   "interior-style"
+  ],
+  "source": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.1331,
+  "native": {
+   "640": {
+    "file": "living-yellow-chair-640.webp",
+    "w": 640,
+    "h": 565
+   },
+   "1280": {
+    "file": "living-yellow-chair-1280.webp",
+    "w": 1280,
+    "h": 1130
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-yellow-chair-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-yellow-chair-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-yellow-chair-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-neutral-sofa",
+  "alt": "Soft neutral living room with layered cushions and rug",
+  "categories": [
+   "living"
+  ],
+  "source": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "living-neutral-sofa-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "living-neutral-sofa-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-neutral-sofa-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-neutral-sofa-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-neutral-sofa-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-rattan-pendants",
+  "alt": "Living room with rattan pendant lights and earthy textures",
+  "categories": [
+   "living",
+   "interior-style"
+  ],
+  "source": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "living-rattan-pendants-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "living-rattan-pendants-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-rattan-pendants-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-rattan-pendants-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-rattan-pendants-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-gallery-wall",
+  "alt": "Bright living room with a framed gallery wall and leather sofa",
+  "categories": [
+   "living",
+   "wall-designs"
+  ],
+  "source": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.3333,
+  "native": {
+   "640": {
+    "file": "living-gallery-wall-640.webp",
+    "w": 640,
+    "h": 480
+   },
+   "1280": {
+    "file": "living-gallery-wall-1280.webp",
+    "w": 1280,
+    "h": 960
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-gallery-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-gallery-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-gallery-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-green-wall",
+  "alt": "Living room with a deep green accent wall and wooden furniture",
+  "categories": [
+   "living",
+   "wallpaper"
+  ],
+  "source": "https://images.unsplash.com/photo-1618219740975-d40978bb7378",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.8957,
+  "native": {
+   "640": {
+    "file": "living-green-wall-640.webp",
+    "w": 640,
+    "h": 338
+   },
+   "1280": {
+    "file": "living-green-wall-1280.webp",
+    "w": 1280,
+    "h": 675
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-green-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-green-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-green-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-boho",
+  "alt": "Boho living room with macrame art and pastel lounge chairs",
+  "categories": [
+   "living",
+   "interior-style"
+  ],
+  "source": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "living-boho-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "living-boho-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-boho-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-boho-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-boho-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-terracotta-rug",
+  "alt": "Living room with woven wall plates and a terracotta rug",
+  "categories": [
+   "living",
+   "interior-style"
+  ],
+  "source": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "living-terracotta-rug-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "living-terracotta-rug-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-terracotta-rug-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-terracotta-rug-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-terracotta-rug-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-blue-sectional",
+  "alt": "Navy sectional sofa with orange accent cushions",
+  "categories": [
+   "living"
+  ],
+  "source": "https://images.unsplash.com/photo-1599619351208-3e6c839d6828",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5028,
+  "native": {
+   "640": {
+    "file": "living-blue-sectional-640.webp",
+    "w": 640,
+    "h": 426
+   },
+   "1280": {
+    "file": "living-blue-sectional-1280.webp",
+    "w": 1280,
+    "h": 852
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-blue-sectional-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-blue-sectional-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-blue-sectional-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-teal-wall",
+  "alt": "Teal feature wall with framed prints above a tan sofa",
+  "categories": [
+   "wallpaper",
+   "living"
+  ],
+  "source": "https://images.unsplash.com/photo-1615873968403-89e068629265",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "living-teal-wall-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "living-teal-wall-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-teal-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-teal-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-teal-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-blue-wall",
+  "alt": "Slate-blue painted living room with a brass pendant",
+  "categories": [
+   "painting",
+   "wallpaper"
+  ],
+  "source": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "living-blue-wall-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "living-blue-wall-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-blue-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-blue-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-blue-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-fireplace-shelves",
+  "alt": "Lounge with built-in shelves and a sculptural pendant",
+  "categories": [
+   "interior-style",
+   "tv-unit"
+  ],
+  "source": "https://images.unsplash.com/photo-1615874694520-474822394e73",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "living-fireplace-shelves-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "living-fireplace-shelves-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-fireplace-shelves-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-fireplace-shelves-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-fireplace-shelves-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-arch-mirror",
+  "alt": "Calm living room with an arched mirror and tan sectional",
+  "categories": [
+   "interior-style",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "living-arch-mirror-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "living-arch-mirror-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-arch-mirror-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-arch-mirror-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-arch-mirror-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-coffered-ceiling",
+  "alt": "Living room with a coffered false ceiling and built-in shelving",
+  "categories": [
+   "false-ceiling",
+   "tv-unit"
+  ],
+  "source": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "living-coffered-ceiling-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "living-coffered-ceiling-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-coffered-ceiling-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-coffered-ceiling-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-coffered-ceiling-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-tv-wall",
+  "alt": "Grey living room with a full-height TV and storage wall",
+  "categories": [
+   "tv-unit",
+   "living"
+  ],
+  "source": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "living-tv-wall-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "living-tv-wall-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-tv-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-tv-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-tv-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "tv-floating-shelves",
+  "alt": "Floating wall unit with display cubbies and framed art",
+  "categories": [
+   "tv-unit",
+   "wall-designs"
+  ],
+  "source": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "tv-floating-shelves-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "tv-floating-shelves-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "tv-floating-shelves-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "tv-floating-shelves-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "tv-floating-shelves-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-open-plan",
+  "alt": "Open-plan living with a floating staircase and large glazing",
+  "categories": [
+   "indoor-space-planning",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "living-open-plan-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "living-open-plan-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-open-plan-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-open-plan-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-open-plan-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-shelf-styling",
+  "alt": "Open shelving styled with books, plants and ceramics",
+  "categories": [
+   "wardrobes-loft",
+   "crockery-unit"
+  ],
+  "source": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "living-shelf-styling-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "living-shelf-styling-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-shelf-styling-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-shelf-styling-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-shelf-styling-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-sideboard",
+  "alt": "White sideboard with a curated gallery of frames",
+  "categories": [
+   "crockery-unit",
+   "wall-designs"
+  ],
+  "source": "https://images.unsplash.com/photo-1618220048045-10a6dbdf83e0",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "living-sideboard-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "living-sideboard-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-sideboard-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-sideboard-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-sideboard-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "living-gallery-frames",
+  "alt": "Colourful gallery of framed prints on picture ledges",
+  "categories": [
+   "wall-designs"
+  ],
+  "source": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "living-gallery-frames-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "living-gallery-frames-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "living-gallery-frames-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "living-gallery-frames-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "living-gallery-frames-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-white-island",
+  "alt": "White modular kitchen with an island and black bar stools",
+  "categories": [
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5056,
+  "native": {
+   "640": {
+    "file": "kitchen-white-island-640.webp",
+    "w": 640,
+    "h": 425
+   },
+   "1280": {
+    "file": "kitchen-white-island-1280.webp",
+    "w": 1280,
+    "h": 850
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-white-island-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-white-island-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-white-island-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-marble-island",
+  "alt": "Bright kitchen with a marble island and glass pendants",
+  "categories": [
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5094,
+  "native": {
+   "640": {
+    "file": "kitchen-marble-island-640.webp",
+    "w": 640,
+    "h": 424
+   },
+   "1280": {
+    "file": "kitchen-marble-island-1280.webp",
+    "w": 1280,
+    "h": 848
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-marble-island-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-marble-island-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-marble-island-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-quartz-counter",
+  "alt": "Kitchen counter in white quartz with pendant lights",
+  "categories": [
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.6667,
+  "native": {
+   "640": {
+    "file": "kitchen-quartz-counter-640.webp",
+    "w": 640,
+    "h": 960
+   },
+   "1280": {
+    "file": "kitchen-quartz-counter-1280.webp",
+    "w": 1280,
+    "h": 1920
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-quartz-counter-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-quartz-counter-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-quartz-counter-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-blue-gloss",
+  "alt": "Blue gloss modular kitchen with a marble breakfast counter",
+  "categories": [
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "kitchen-blue-gloss-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "kitchen-blue-gloss-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-blue-gloss-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-blue-gloss-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-blue-gloss-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-timber-island",
+  "alt": "Kitchen with a timber-clad island and black pendants",
+  "categories": [
+   "modular-kitchen",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "kitchen-timber-island-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "kitchen-timber-island-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-timber-island-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-timber-island-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-timber-island-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-open-shelves",
+  "alt": "Kitchen with open plate racks and a farmhouse sink",
+  "categories": [
+   "crockery-unit",
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1556909172-54557c7e4fb7",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "kitchen-open-shelves-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "kitchen-open-shelves-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-open-shelves-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-open-shelves-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-open-shelves-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-shaker",
+  "alt": "Classic shaker kitchen with glass-front crockery cabinets",
+  "categories": [
+   "crockery-unit",
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "kitchen-shaker-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "kitchen-shaker-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-shaker-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-shaker-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-shaker-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-appliance-wall",
+  "alt": "Integrated appliance wall in a handle-less kitchen",
+  "categories": [
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.669,
+  "native": {
+   "640": {
+    "file": "kitchen-appliance-wall-640.webp",
+    "w": 640,
+    "h": 383
+   },
+   "1280": {
+    "file": "kitchen-appliance-wall-1280.webp",
+    "w": 1280,
+    "h": 767
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-appliance-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-appliance-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-appliance-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "kitchen-dark-compact",
+  "alt": "Compact kitchen with dark lower cabinets and wood floor",
+  "categories": [
+   "modular-kitchen"
+  ],
+  "source": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.75,
+  "native": {
+   "640": {
+    "file": "kitchen-dark-compact-640.webp",
+    "w": 640,
+    "h": 853
+   },
+   "1280": {
+    "file": "kitchen-dark-compact-1280.webp",
+    "w": 1280,
+    "h": 1707
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "kitchen-dark-compact-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "kitchen-dark-compact-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "kitchen-dark-compact-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-tufted",
+  "alt": "Bedroom with a tufted headboard and upholstered bench",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bed-tufted-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bed-tufted-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-tufted-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-tufted-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-tufted-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-orange-ottomans",
+  "alt": "Bedroom with twin orange ottomans and wall sconces",
+  "categories": [
+   "bedroom",
+   "lights"
+  ],
+  "source": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4769,
+  "native": {
+   "640": {
+    "file": "bed-orange-ottomans-640.webp",
+    "w": 640,
+    "h": 433
+   },
+   "1280": {
+    "file": "bed-orange-ottomans-1280.webp",
+    "w": 1280,
+    "h": 867
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-orange-ottomans-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-orange-ottomans-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-orange-ottomans-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-panel-headboard",
+  "alt": "Bedroom with a padded panel headboard and bedside lamps",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bed-panel-headboard-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bed-panel-headboard-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-panel-headboard-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-panel-headboard-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-panel-headboard-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-chandelier",
+  "alt": "Bedroom with a sputnik chandelier and channel-tufted bed",
+  "categories": [
+   "bedroom",
+   "lights"
+  ],
+  "source": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "bed-chandelier-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "bed-chandelier-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-chandelier-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-chandelier-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-chandelier-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-black-wall",
+  "alt": "Moody bedroom with a black wall and garden views",
+  "categories": [
+   "bedroom",
+   "interior-style"
+  ],
+  "source": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5758,
+  "native": {
+   "640": {
+    "file": "bed-black-wall-640.webp",
+    "w": 640,
+    "h": 406
+   },
+   "1280": {
+    "file": "bed-black-wall-1280.webp",
+    "w": 1280,
+    "h": 812
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-black-wall-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-black-wall-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-black-wall-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-round-mirror",
+  "alt": "Light bedroom with a round mirror and rattan pendant",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1609766857041-ed402ea8069a",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bed-round-mirror-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bed-round-mirror-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-round-mirror-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-round-mirror-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-round-mirror-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-botanical",
+  "alt": "Bedroom with botanical prints and a woven pendant",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0,
+  "native": {
+   "640": {
+    "file": "bed-botanical-640.webp",
+    "w": 640,
+    "h": 640
+   },
+   "1280": {
+    "file": "bed-botanical-1280.webp",
+    "w": 1280,
+    "h": 1280
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-botanical-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-botanical-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-botanical-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-grey-calm",
+  "alt": "Calm grey bedroom with floor-to-ceiling doors",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1600607687644-c7171b42498f",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bed-grey-calm-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bed-grey-calm-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-grey-calm-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-grey-calm-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-grey-calm-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-low-timber",
+  "alt": "Low timber platform bed in a neutral bedroom",
+  "categories": [
+   "bedroom",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bed-low-timber-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bed-low-timber-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-low-timber-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-low-timber-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-low-timber-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-white-panel",
+  "alt": "White bedroom with wall panelling and soft linen",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1588046130717-0eb0c9a3ba15",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.8371,
+  "native": {
+   "640": {
+    "file": "bed-white-panel-640.webp",
+    "w": 640,
+    "h": 765
+   },
+   "1280": {
+    "file": "bed-white-panel-1280.webp",
+    "w": 1280,
+    "h": 1529
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-white-panel-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-white-panel-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-white-panel-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-monochrome",
+  "alt": "Monochrome bedroom with a black accent armchair",
+  "categories": [
+   "bedroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bed-monochrome-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bed-monochrome-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-monochrome-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-monochrome-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-monochrome-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bed-tall-unit",
+  "alt": "Tall wall-mounted storage unit with open cubbies",
+  "categories": [
+   "wardrobes-loft"
+  ],
+  "source": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.6665,
+  "native": {
+   "640": {
+    "file": "bed-tall-unit-640.webp",
+    "w": 640,
+    "h": 960
+   },
+   "1280": {
+    "file": "bed-tall-unit-1280.webp",
+    "w": 1280,
+    "h": 1921
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bed-tall-unit-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bed-tall-unit-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bed-tall-unit-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-freestanding-tub",
+  "alt": "Bathroom with a freestanding tub and twin vessel basins",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4981,
+  "native": {
+   "640": {
+    "file": "bath-freestanding-tub-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bath-freestanding-tub-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-freestanding-tub-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-freestanding-tub-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-freestanding-tub-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-marble-vanity",
+  "alt": "Marble bathroom with brass round mirrors and double vanity",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1564540583246-934409427776",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4688,
+  "native": {
+   "640": {
+    "file": "bath-marble-vanity-640.webp",
+    "w": 640,
+    "h": 436
+   },
+   "1280": {
+    "file": "bath-marble-vanity-1280.webp",
+    "w": 1280,
+    "h": 871
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-marble-vanity-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-marble-vanity-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-marble-vanity-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-black-basin",
+  "alt": "Grey stone bathroom with a black basin and backlit mirror",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1604709177225-055f99402ea3",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bath-black-basin-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bath-black-basin-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-black-basin-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-black-basin-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-black-basin-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-walkin-shower",
+  "alt": "Bathroom with a glass walk-in shower and wooden vanity",
+  "categories": [
+   "bathroom",
+   "electrical-plumbing"
+  ],
+  "source": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bath-walkin-shower-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bath-walkin-shower-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-walkin-shower-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-walkin-shower-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-walkin-shower-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-wood-vanity",
+  "alt": "Bathroom with a floating oak vanity and dark floor tiles",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1600607688066-890987f18a86",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bath-wood-vanity-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bath-wood-vanity-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-wood-vanity-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-wood-vanity-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-wood-vanity-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-floating-vanity",
+  "alt": "Floating timber vanity with a vessel basin",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5094,
+  "native": {
+   "640": {
+    "file": "bath-floating-vanity-640.webp",
+    "w": 640,
+    "h": 424
+   },
+   "1280": {
+    "file": "bath-floating-vanity-1280.webp",
+    "w": 1280,
+    "h": 848
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-floating-vanity-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-floating-vanity-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-floating-vanity-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-tub-window",
+  "alt": "Freestanding tub beside a tall window",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1521783593447-5702b9bfd267",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.0412,
+  "native": {
+   "640": {
+    "file": "bath-tub-window-640.webp",
+    "w": 640,
+    "h": 615
+   },
+   "1280": {
+    "file": "bath-tub-window-1280.webp",
+    "w": 1280,
+    "h": 1229
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-tub-window-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-tub-window-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-tub-window-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-concrete",
+  "alt": "Concrete-finish bathroom with a freestanding bath",
+  "categories": [
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.6667,
+  "native": {
+   "640": {
+    "file": "bath-concrete-640.webp",
+    "w": 640,
+    "h": 960
+   },
+   "1280": {
+    "file": "bath-concrete-1280.webp",
+    "w": 1280,
+    "h": 1920
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-concrete-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-concrete-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-concrete-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "dining-green-chairs",
+  "alt": "Dining room with emerald chairs and a sculptural chandelier",
+  "categories": [
+   "dining",
+   "crockery-unit"
+  ],
+  "source": "https://images.unsplash.com/photo-1617806118233-18e1de247200",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "dining-green-chairs-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "dining-green-chairs-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "dining-green-chairs-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "dining-green-chairs-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "dining-green-chairs-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "dining-garden-view",
+  "alt": "Dining table under a pendant with garden views",
+  "categories": [
+   "dining"
+  ],
+  "source": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.7498,
+  "native": {
+   "640": {
+    "file": "dining-garden-view-640.webp",
+    "w": 640,
+    "h": 854
+   },
+   "1280": {
+    "file": "dining-garden-view-1280.webp",
+    "w": 1280,
+    "h": 1707
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "dining-garden-view-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "dining-garden-view-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "dining-garden-view-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "dining-open-plan",
+  "alt": "Open-plan dining with timber cladding and a long table",
+  "categories": [
+   "dining",
+   "indoor-space-planning"
+  ],
+  "source": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "dining-open-plan-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "dining-open-plan-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "dining-open-plan-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "dining-open-plan-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "dining-open-plan-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "study-green",
+  "alt": "Home study with a sage green wall and a timber desk",
+  "categories": [
+   "indoor-space-planning",
+   "home-interior"
+  ],
+  "source": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.3333,
+  "native": {
+   "640": {
+    "file": "study-green-640.webp",
+    "w": 640,
+    "h": 480
+   },
+   "1280": {
+    "file": "study-green-1280.webp",
+    "w": 1280,
+    "h": 960
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "study-green-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "study-green-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "study-green-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "study-white-desk",
+  "alt": "Minimal white work-from-home corner with a leather chair",
+  "categories": [
+   "indoor-space-planning"
+  ],
+  "source": "https://images.unsplash.com/photo-1596079890744-c1a0462d0975",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "study-white-desk-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "study-white-desk-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "study-white-desk-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "study-white-desk-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "study-white-desk-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "ext-garden-modern",
+  "alt": "Modern home exterior with a lawn at dusk",
+  "categories": [
+   "outdoor-utility"
+  ],
+  "source": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "ext-garden-modern-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "ext-garden-modern-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "ext-garden-modern-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "ext-garden-modern-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "ext-garden-modern-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "ext-glass-pool",
+  "alt": "Glass balustrade staircase opening onto a pool deck",
+  "categories": [
+   "outdoor-utility",
+   "glazing"
+  ],
+  "source": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "ext-glass-pool-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "ext-glass-pool-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "ext-glass-pool-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "ext-glass-pool-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "ext-glass-pool-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "ext-timber-house",
+  "alt": "Contemporary house with timber and black cladding",
+  "categories": [
+   "outdoor-utility",
+   "glazing"
+  ],
+  "source": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "ext-timber-house-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "ext-timber-house-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "ext-timber-house-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "ext-timber-house-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "ext-timber-house-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "ext-dark-facade",
+  "alt": "Dark-clad home with glowing windows at night",
+  "categories": [
+   "outdoor-utility"
+  ],
+  "source": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.6667,
+  "native": {
+   "640": {
+    "file": "ext-dark-facade-640.webp",
+    "w": 640,
+    "h": 960
+   },
+   "1280": {
+    "file": "ext-dark-facade-1280.webp",
+    "w": 1280,
+    "h": 1920
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "ext-dark-facade-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "ext-dark-facade-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "ext-dark-facade-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "ext-cladding",
+  "alt": "Villa facade with timber-look cladding panels",
+  "categories": [
+   "glazing"
+  ],
+  "source": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.1923,
+  "native": {
+   "640": {
+    "file": "ext-cladding-640.webp",
+    "w": 640,
+    "h": 537
+   },
+   "1280": {
+    "file": "ext-cladding-1280.webp",
+    "w": 1280,
+    "h": 1074
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "ext-cladding-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "ext-cladding-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "ext-cladding-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "ext-dusk-courtyard",
+  "alt": "Villa with lit vertical windows and a manicured lawn",
+  "categories": [
+   "outdoor-utility"
+  ],
+  "source": "https://images.unsplash.com/photo-1600585153490-76fb20a32601",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "ext-dusk-courtyard-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "ext-dusk-courtyard-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "ext-dusk-courtyard-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "ext-dusk-courtyard-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "ext-dusk-courtyard-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "plans-drafting",
+  "alt": "Designer drafting a floor plan by hand",
+  "categories": [
+   "indoor-space-planning",
+   "process"
+  ],
+  "source": "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "plans-drafting-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "plans-drafting-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "plans-drafting-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "plans-drafting-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "plans-drafting-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "plans-desk",
+  "alt": "Designer reviewing printed plans at a work table",
+  "categories": [
+   "process",
+   "indoor-space-planning"
+  ],
+  "source": "https://images.unsplash.com/photo-1581092160562-40aa08e78837",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "plans-desk-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "plans-desk-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "plans-desk-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "plans-desk-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "plans-desk-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "craft-carpentry",
+  "alt": "Carpenter cutting timber in a workshop",
+  "categories": [
+   "process"
+  ],
+  "source": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "craft-carpentry-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "craft-carpentry-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "craft-carpentry-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "craft-carpentry-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "craft-carpentry-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "team-meeting",
+  "alt": "Design team celebrating at a project meeting",
+  "categories": [
+   "process",
+   "about"
+  ],
+  "source": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "team-meeting-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "team-meeting-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "team-meeting-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "team-meeting-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "team-meeting-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "team-presentation",
+  "alt": "Designer presenting a concept to a group in a studio",
+  "categories": [
+   "about",
+   "commercial"
+  ],
+  "source": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7778,
+  "native": {
+   "640": {
+    "file": "team-presentation-640.webp",
+    "w": 640,
+    "h": 360
+   },
+   "1280": {
+    "file": "team-presentation-1280.webp",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "team-presentation-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "team-presentation-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "team-presentation-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "paint-roller",
+  "alt": "Paint roller applying a fresh coat of pale blue paint",
+  "categories": [
+   "painting"
+  ],
+  "source": "https://images.unsplash.com/photo-1562259949-e8e7689d7828",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.432,
+  "native": {
+   "640": {
+    "file": "paint-roller-640.webp",
+    "w": 640,
+    "h": 447
+   },
+   "1280": {
+    "file": "paint-roller-1280.webp",
+    "w": 1280,
+    "h": 894
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "paint-roller-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "paint-roller-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "paint-roller-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "electrician",
+  "alt": "Electrician in a hard hat fitting a distribution board",
+  "categories": [
+   "electrical-plumbing"
+  ],
+  "source": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4981,
+  "native": {
+   "640": {
+    "file": "electrician-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "electrician-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "electrician-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "electrician-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "electrician-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "plumbing-pipes",
+  "alt": "Neatly run plumbing pipework and valves",
+  "categories": [
+   "electrical-plumbing"
+  ],
+  "source": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.3333,
+  "native": {
+   "640": {
+    "file": "plumbing-pipes-640.webp",
+    "w": 640,
+    "h": 480
+   },
+   "1280": {
+    "file": "plumbing-pipes-1280.webp",
+    "w": 1280,
+    "h": 960
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "plumbing-pipes-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "plumbing-pipes-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "plumbing-pipes-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "bath-tap",
+  "alt": "Chrome bath mixer tap close-up",
+  "categories": [
+   "electrical-plumbing",
+   "bathroom"
+  ],
+  "source": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "bath-tap-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "bath-tap-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "bath-tap-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "bath-tap-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "bath-tap-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-open-plan",
+  "alt": "Open office with a long corridor and black ceiling",
+  "categories": [
+   "office"
+  ],
+  "source": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4981,
+  "native": {
+   "640": {
+    "file": "office-open-plan-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-open-plan-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-open-plan-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-open-plan-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-open-plan-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-glass-cabins",
+  "alt": "Office floor with glass-partitioned cabins",
+  "categories": [
+   "partitions",
+   "door-system"
+  ],
+  "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4981,
+  "native": {
+   "640": {
+    "file": "office-glass-cabins-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-glass-cabins-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-glass-cabins-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-glass-cabins-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-glass-cabins-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-panorama",
+  "alt": "Office with full-height glazing and a meeting table",
+  "categories": [
+   "office",
+   "glazing"
+  ],
+  "source": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4981,
+  "native": {
+   "640": {
+    "file": "office-panorama-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-panorama-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-panorama-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-panorama-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-panorama-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-lounge",
+  "alt": "Office breakout lounge with lounge chairs and pendant lamp",
+  "categories": [
+   "office",
+   "commercial"
+  ],
+  "source": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-lounge-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-lounge-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-lounge-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-lounge-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-lounge-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-glazed-desk",
+  "alt": "Workstation beside tall windows with indoor plants",
+  "categories": [
+   "office",
+   "glazing"
+  ],
+  "source": "https://images.unsplash.com/photo-1497215728101-856f4ea42174",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-glazed-desk-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-glazed-desk-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-glazed-desk-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-glazed-desk-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-glazed-desk-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-glass-corridor",
+  "alt": "Glass corridor with frameless doors in a modern office",
+  "categories": [
+   "door-system",
+   "partitions"
+  ],
+  "source": "https://images.unsplash.com/photo-1497366412874-3415097a27e7",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4981,
+  "native": {
+   "640": {
+    "file": "office-glass-corridor-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-glass-corridor-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-glass-corridor-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-glass-corridor-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-glass-corridor-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-boardroom",
+  "alt": "Boardroom with a long table and tall windows",
+  "categories": [
+   "video-conferencing",
+   "office"
+  ],
+  "source": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-boardroom-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-boardroom-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-boardroom-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-boardroom-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-boardroom-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-ducts",
+  "alt": "Large office with exposed ductwork and services overhead",
+  "categories": [
+   "hvac",
+   "fire-safety"
+  ],
+  "source": "https://images.unsplash.com/photo-1531973576160-7125cd663d86",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4991,
+  "native": {
+   "640": {
+    "file": "office-ducts-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-ducts-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-ducts-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-ducts-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-ducts-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-industrial",
+  "alt": "Industrial-style office with exposed ceiling services",
+  "categories": [
+   "hvac",
+   "office"
+  ],
+  "source": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-industrial-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-industrial-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-industrial-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-industrial-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-industrial-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-coworking",
+  "alt": "Coworking space with long tables and festoon lights",
+  "categories": [
+   "commercial",
+   "lights"
+  ],
+  "source": "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-coworking-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-coworking-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-coworking-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-coworking-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-coworking-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-mixed-ceiling",
+  "alt": "Office with mixed open ceiling and patterned rug",
+  "categories": [
+   "false-ceiling",
+   "commercial"
+  ],
+  "source": "https://images.unsplash.com/photo-1600508774634-4e11d34730e2",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-mixed-ceiling-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-mixed-ceiling-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-mixed-ceiling-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-mixed-ceiling-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-mixed-ceiling-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-lounge-brick",
+  "alt": "Lounge seating against exposed brick in a workspace",
+  "categories": [
+   "commercial"
+  ],
+  "source": "https://images.unsplash.com/photo-1538688525198-9b88f6f53126",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.3333,
+  "native": {
+   "640": {
+    "file": "office-lounge-brick-640.webp",
+    "w": 640,
+    "h": 480
+   },
+   "1280": {
+    "file": "office-lounge-brick-1280.webp",
+    "w": 1280,
+    "h": 960
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-lounge-brick-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-lounge-brick-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-lounge-brick-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-meeting-laptops",
+  "alt": "Team meeting around laptops at a conference table",
+  "categories": [
+   "video-conferencing"
+  ],
+  "source": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "office-meeting-laptops-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "office-meeting-laptops-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-meeting-laptops-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-meeting-laptops-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-meeting-laptops-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "office-video-call",
+  "alt": "Laptop showing a video conference with many participants",
+  "categories": [
+   "video-conferencing"
+  ],
+  "source": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.3333,
+  "native": {
+   "640": {
+    "file": "office-video-call-640.webp",
+    "w": 640,
+    "h": 480
+   },
+   "1280": {
+    "file": "office-video-call-1280.webp",
+    "w": 1280,
+    "h": 960
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "office-video-call-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "office-video-call-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "office-video-call-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "cctv-cameras",
+  "alt": "Array of security cameras on a dark wall",
+  "categories": [
+   "cctv"
+  ],
+  "source": "https://images.unsplash.com/photo-1557597774-9d273605dfa9",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.487,
+  "native": {
+   "640": {
+    "file": "cctv-cameras-640.webp",
+    "w": 640,
+    "h": 430
+   },
+   "1280": {
+    "file": "cctv-cameras-1280.webp",
+    "w": 1280,
+    "h": 861
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "cctv-cameras-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "cctv-cameras-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "cctv-cameras-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "server-rack",
+  "alt": "Server rack with neatly dressed network cables",
+  "categories": [
+   "network",
+   "cctv"
+  ],
+  "source": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.7817,
+  "native": {
+   "640": {
+    "file": "server-rack-640.webp",
+    "w": 640,
+    "h": 359
+   },
+   "1280": {
+    "file": "server-rack-1280.webp",
+    "w": 1280,
+    "h": 718
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "server-rack-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "server-rack-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "server-rack-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "network-patch",
+  "alt": "Network patch panel with blue ethernet cables",
+  "categories": [
+   "network"
+  ],
+  "source": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "network-patch-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "network-patch-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "network-patch-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "network-patch-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "network-patch-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "smart-lock",
+  "alt": "Smart door lock operated from a phone",
+  "categories": [
+   "access-control",
+   "door-system"
+  ],
+  "source": "https://images.unsplash.com/photo-1558002038-1055907df827",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "smart-lock-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "smart-lock-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "smart-lock-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "smart-lock-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "smart-lock-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "digital-lock",
+  "alt": "Padlock symbol over a keyboard for digital security",
+  "categories": [
+   "access-control"
+  ],
+  "source": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.4991,
+  "native": {
+   "640": {
+    "file": "digital-lock-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "digital-lock-1280.webp",
+    "w": 1280,
+    "h": 854
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "digital-lock-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "digital-lock-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "digital-lock-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "pendant-teal",
+  "alt": "Single white pendant lamp against a teal wall",
+  "categories": [
+   "lights"
+  ],
+  "source": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "pendant-teal-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "pendant-teal-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "pendant-teal-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "pendant-teal-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "pendant-teal-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "lamp-tripod",
+  "alt": "Tripod table lamp glowing on a sideboard",
+  "categories": [
+   "lights"
+  ],
+  "source": "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "lamp-tripod-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "lamp-tripod-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "lamp-tripod-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "lamp-tripod-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "lamp-tripod-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "pendant-minimal",
+  "alt": "Minimal pendant over a white table",
+  "categories": [
+   "lights",
+   "false-ceiling"
+  ],
+  "source": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.25,
+  "native": {
+   "640": {
+    "file": "pendant-minimal-640.webp",
+    "w": 640,
+    "h": 512
+   },
+   "1280": {
+    "file": "pendant-minimal-1280.webp",
+    "w": 1280,
+    "h": 1024
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "pendant-minimal-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "pendant-minimal-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "pendant-minimal-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "floor-oak-room",
+  "alt": "Empty room with light oak flooring",
+  "categories": [
+   "flooring"
+  ],
+  "source": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.6667,
+  "native": {
+   "640": {
+    "file": "floor-oak-room-640.webp",
+    "w": 640,
+    "h": 960
+   },
+   "1280": {
+    "file": "floor-oak-room-1280.webp",
+    "w": 1280,
+    "h": 1920
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "floor-oak-room-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "floor-oak-room-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "floor-oak-room-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "floor-wide-plank",
+  "alt": "Bright empty room with wide-plank wooden floor",
+  "categories": [
+   "flooring"
+  ],
+  "source": "https://images.unsplash.com/photo-1630699144867-37acec97df5a",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "floor-wide-plank-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "floor-wide-plank-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "floor-wide-plank-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "floor-wide-plank-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "floor-wide-plank-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "floor-chair-oak",
+  "alt": "Lounge chair on a pale oak floor",
+  "categories": [
+   "flooring"
+  ],
+  "source": "https://images.unsplash.com/photo-1501045661006-fcebe0257c3f",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "floor-chair-oak-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "floor-chair-oak-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "floor-chair-oak-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "floor-chair-oak-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "floor-chair-oak-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "facade-glass",
+  "alt": "Glass and panel cladding on a residential tower",
+  "categories": [
+   "glazing"
+  ],
+  "source": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 0.75,
+  "native": {
+   "640": {
+    "file": "facade-glass-640.webp",
+    "w": 640,
+    "h": 853
+   },
+   "1280": {
+    "file": "facade-glass-1280.webp",
+    "w": 1280,
+    "h": 1707
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "facade-glass-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "facade-glass-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "facade-glass-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ },
+ {
+  "key": "towers-glass",
+  "alt": "Glass curtain-wall towers seen from below",
+  "categories": [
+   "glazing",
+   "commercial"
+  ],
+  "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+  "licence": "Unsplash Licence (free for commercial use)",
+  "ratio": 1.5,
+  "native": {
+   "640": {
+    "file": "towers-glass-640.webp",
+    "w": 640,
+    "h": 427
+   },
+   "1280": {
+    "file": "towers-glass-1280.webp",
+    "w": 1280,
+    "h": 853
+   }
+  },
+  "banner": {
+   "d": {
+    "file": "towers-glass-banner-d.webp",
+    "w": 1920,
+    "h": 800
+   },
+   "t": {
+    "file": "towers-glass-banner-t.webp",
+    "w": 1200,
+    "h": 800
+   },
+   "m": {
+    "file": "towers-glass-banner-m.webp",
+    "w": 800,
+    "h": 1000
+   }
+  }
+ }
+]

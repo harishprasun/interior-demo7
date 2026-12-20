@@ -1,0 +1,55 @@
+{
+ "canonicalBase": "https://harishprasun.github.io/interior-demo7/",
+ "business": {
+  "name": "Kaveri Living Interiors",
+  "initials": "KL",
+  "tagline": "Interior design and turnkey execution for homes, offices and commercial spaces",
+  "designer": "Principal designer name",
+  "phone": "+919876543210",
+  "phoneDisplay": "+91 98765 43210",
+  "whatsapp": "919876543210",
+  "email": "hello@example.com",
+  "street": "No. 12, Sample Street, T. Nagar",
+  "address": "No. 12, Sample Street, T. Nagar, Chennai 600017",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "pincode": "600017",
+  "hours": "Mon–Sat, 10 AM – 7 PM",
+  "areas": [
+   "Chennai",
+   "Coimbatore",
+   "Madurai",
+   "Tiruchirappalli",
+   "Salem",
+   "Tiruppur",
+   "Erode",
+   "Vellore",
+   "Tirunelveli"
+  ],
+  "mapQuery": "T. Nagar, Chennai, Tamil Nadu",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=T.+Nagar,+Chennai",
+  "facebook": "https://www.facebook.com/",
+  "instagram": "https://www.instagram.com/",
+  "youtube": "https://www.youtube.com/",
+  "pinterest": "https://www.pinterest.com/",
+  "linkedin": "https://www.linkedin.com/"
+ },
+ "stats": [
+  [
+   "41",
+   "Services under one roof"
+  ],
+  [
+   "3",
+   "Studios: home, office, commercial"
+  ],
+  [
+   "5",
+   "Step transparent process"
+  ],
+  [
+   "3D",
+   "Views before you build"
+  ]
+ ]
+}

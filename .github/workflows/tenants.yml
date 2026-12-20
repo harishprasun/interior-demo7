@@ -1,0 +1,24 @@
+# Converts tenants.xlsx into data/tenants.js and creates /c/<slug>/ demo links whenever the Excel file changes.
+name: Update customers from Excel
+on:
+  push:
+    paths: ['tenants.xlsx']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install openpyxl==3.1.5
+      - run: python3 tools/excel_to_json.py
+      - name: Commit generated files
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add data/tenants.js data/tenants.json data/overrides c
+          git diff --cached --quiet || git commit -m "Update customers from tenants.xlsx"
+          git push

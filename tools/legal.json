@@ -1,0 +1,175 @@
+{
+ "privacy": {
+  "title": "Privacy Policy",
+  "intro": "This policy explains what personal information we collect through this website, how we use it, and the choices you have. It is written with India's Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000 in mind.",
+  "sections": [
+   [
+    "Information we collect",
+    [
+     "When you contact us by phone, WhatsApp, email or the enquiry form, we receive the details you choose to share, such as your name, phone number, site location, preferred visit date and project requirements.",
+     "The enquiry form on this website does not store your details on our web server. It prepares a WhatsApp message which you send yourself. If we later connect a form service, this policy will be updated to name it."
+    ]
+   ],
+   [
+    "How we use your information",
+    [
+     "To respond to your enquiry, arrange site visits, prepare designs and quotations, deliver our services and provide after-sales support.",
+     "We do not sell your personal information. We share it only with team members and contractors who need it to deliver your project, or where the law requires."
+    ]
+   ],
+   [
+    "Third-party services",
+    [
+     "This website embeds Google Maps and may embed YouTube videos. Those services may set their own cookies and collect data under their own privacy policies when you interact with them.",
+     "Links to WhatsApp, Facebook, Instagram, YouTube, Pinterest and LinkedIn take you to those platforms, which have their own policies."
+    ]
+   ],
+   [
+    "Retention and security",
+    [
+     "We keep enquiry and project records only as long as needed for the purposes above, for warranty support, and to meet legal and tax obligations.",
+     "We take reasonable technical and organisational measures to protect your information, but no method of transmission over the internet is completely secure."
+    ]
+   ],
+   [
+    "Your rights",
+    [
+     "You may ask us to access, correct or erase your personal information, or withdraw consent for its use, by contacting us using the details on our Contact page. We will respond within a reasonable time."
+    ]
+   ],
+   [
+    "Changes",
+    [
+     "We may update this policy from time to time. The date at the top shows when it was last revised."
+    ]
+   ]
+  ]
+ },
+ "terms": {
+  "title": "Terms & Conditions",
+  "intro": "These terms govern your use of this website. Separate written agreements and quotations govern any design or execution work we carry out for you.",
+  "sections": [
+   [
+    "Use of this website",
+    [
+     "You may browse this website for personal, non-commercial purposes. You must not copy, reproduce, mirror, scrape or redistribute its content, design, code, photographs or videos without our written permission.",
+     "You must not attempt to interfere with the website's security or operation, or use automated tools to extract its content."
+    ]
+   ],
+   [
+    "Information on this website",
+    [
+     "Designs, photographs, prices and timelines shown are illustrative. Prices marked 'starting from' are indicative and are confirmed only in a written, itemised quotation.",
+     "Actual materials, colours and finishes may vary from images because of lighting, screens and natural variation in materials."
+    ]
+   ],
+   [
+    "Quotations and projects",
+    [
+     "A project begins only after you accept a written quotation and pay the booking amount stated in it. Scope, payment milestones, timelines and warranty terms are set out in that quotation or agreement.",
+     "Changes to approved designs after production starts may affect cost and timeline and will be confirmed in writing."
+    ]
+   ],
+   [
+    "Intellectual property",
+    [
+     "All designs, drawings, 3D views, text and branding on this website remain our property or that of our licensors. Photographs are used under their respective licences."
+    ]
+   ],
+   [
+    "Limitation of liability",
+    [
+     "To the extent permitted by law, we are not liable for any indirect loss arising from use of this website. Nothing in these terms limits rights you have under the Consumer Protection Act, 2019."
+    ]
+   ],
+   [
+    "Governing law",
+    [
+     "These terms are governed by the laws of India. Courts in the city of our registered office have jurisdiction, subject to any rights you have as a consumer."
+    ]
+   ]
+  ]
+ },
+ "cookies": {
+  "title": "Cookie Policy",
+  "intro": "This page explains how this website uses cookies and similar browser storage.",
+  "sections": [
+   [
+    "What we use",
+    [
+     "This website does not use advertising or analytics cookies by default.",
+     "It uses your browser's session storage to remember which demo or customer version of the site you are viewing, and local storage for the admin dashboard's unsaved drafts. This information stays on your device."
+    ]
+   ],
+   [
+    "Third-party cookies",
+    [
+     "Embedded Google Maps and YouTube players may set cookies when they load or when you interact with them. We load YouTube using its privacy-enhanced mode where possible."
+    ]
+   ],
+   [
+    "Managing cookies",
+    [
+     "You can clear or block cookies and site storage in your browser settings. Blocking them will not stop you from browsing this website."
+    ]
+   ]
+  ]
+ },
+ "disclaimer": {
+  "title": "Disclaimer",
+  "intro": "The information on this website is provided for general information about our services.",
+  "sections": [
+   [
+    "No professional advice",
+    [
+     "Content such as guides and FAQs is general in nature. It is not a substitute for a site-specific assessment by a qualified designer, engineer or electrician."
+    ]
+   ],
+   [
+    "Images and examples",
+    [
+     "Some photographs on this website are licensed stock images used to illustrate styles and services. They are not necessarily projects completed by us unless a page says so.",
+     "Demo project names and placeholder testimonials are marked and will be replaced with genuine work and reviews."
+    ]
+   ],
+   [
+    "External links",
+    [
+     "We are not responsible for the content or privacy practices of websites we link to."
+    ]
+   ]
+  ]
+ },
+ "refund": {
+  "title": "Refund & Return Policy",
+  "intro": "Interior projects are custom-made, so our refund terms depend on the stage of your project. The specific terms in your signed quotation or agreement take priority over this summary.",
+  "sections": [
+   [
+    "Booking amount",
+    [
+     "If you cancel before design work begins, the booking amount is refundable after deducting any costs already incurred, as stated in your quotation.",
+     "Once design work has started, the booking amount is adjusted against design services delivered."
+    ]
+   ],
+   [
+    "Custom-made products",
+    [
+     "Modular units, furniture and fittings made to your approved design cannot be returned once production has started, because they are made to measure.",
+     "Standard catalogue items may be returnable if unused and in original packaging, subject to the supplier's policy."
+    ]
+   ],
+   [
+    "Defects and warranty",
+    [
+     "If an item has a manufacturing defect, tell us within the warranty period. We will repair or replace it as set out in your warranty terms."
+    ]
+   ],
+   [
+    "How refunds are paid",
+    [
+     "Approved refunds are paid to the original payment method or by bank transfer within a reasonable period after approval."
+    ]
+   ]
+  ]
+ }
+}

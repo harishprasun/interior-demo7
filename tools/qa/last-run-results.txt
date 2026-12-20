@@ -1,0 +1,48 @@
+PASS drawer opens
+PASS background scroll locked
+PASS focus moved to close button
+PASS accordion expands
+PASS accordion collapses
+PASS Escape closes drawer
+PASS scroll restored — scrollY=900
+PASS close button closes drawer
+PASS drawer items ≥ 44px tall — 56px
+PASS link selection navigates & closes
+PASS mega opens with keyboard
+PASS mega stays inside screen
+PASS ArrowDown moves focus into mega
+PASS Escape closes mega and returns focus
+PASS click outside closes mega
+PASS filter shows only kitchens
+PASS lightbox opens
+PASS lightbox next image (keyboard)
+PASS lightbox closes with Escape
+PASS form validation blocks empty submit
+PASS /c/<slug>/ link opens customer site
+PASS tenant name/title applied — Noyyal Design Studio | Interior Designers in Chennai
+PASS tenant theme + fonts applied
+PASS menu items hidden per tenant (visible_pages)
+PASS section hidden per tenant (hidden_sections)
+PASS tenant phone link
+PASS tenant persists across navigation
+PASS hidden page shows "not available"
+PASS XSS: HTML in business name rendered as text — <img src=x onerror=alert(1)>
+PASS XSS: script text in content not executed — [0,0,"<script>alert(2)</script><b>x</b>"]
+PASS URL poisoning: javascript: social link rejected — https://www.facebook.com/
+PASS URL poisoning: off-domain Instagram link hidden
+PASS phone injection stripped to digits — tel:1
+PASS image path traversal / external / javascript: rejected
+PASS CSS injection in theme colour rejected — #c0603f
+PASS prototype pollution blocked
+PASS URL manipulation ?c=../../etc falls back safely
+PASS URL manipulation ?c=%3Cscript%3E falls back safely
+PASS URL manipulation ?c=unknown-tenant falls back safely
+PASS URL manipulation ?c=demo'onload=alert(1) falls back safely
+PASS URL manipulation ?edit=1 falls back safely
+PASS no alert dialogs fired during tests
+PASS site refuses to render inside foreign frame
+PASS CSP blocks injected inline scripts
+PASS right-click blocked on images
+PASS Ctrl+S (save page) blocked
+PASS opens directly from index.html (file://)
+PASS inner page works from file://

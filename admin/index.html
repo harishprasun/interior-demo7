@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; font-src 'self'; frame-src 'self'; connect-src 'self' https://api.github.com; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Website editor</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<!-- ============ LOGIN ============ -->
+<section id="login" class="login">
+ <form id="login-form" class="login-card" autocomplete="off">
+  <p class="login-mark" aria-hidden="true">◆</p>
+  <h1>Website editor</h1>
+  <p class="muted">Sign in to edit your website.</p>
+  <label for="l-slug">Website ID</label>
+  <input id="l-slug" name="slug" required maxlength="40" placeholder="e.g. demo" autocapitalize="none" spellcheck="false">
+  <label for="l-pass">Password</label>
+  <input id="l-pass" name="pass" type="password" required maxlength="100">
+  <label class="check"><input type="checkbox" id="l-owner"> I am the site owner (agency login)</label>
+  <p id="login-error" class="error" role="alert" hidden></p>
+  <button class="a-btn primary wide" type="submit">Sign in</button>
+  <p class="tiny muted">Demo: Website ID <b>demo</b>, password <b>demo@123</b>. Owner: any ID, password <b>change-me-now</b>. Change both before going live.</p>
+ </form>
+</section>
+
+<!-- ============ APP ============ -->
+<div id="app" class="app" hidden>
+ <header class="topbar">
+  <div class="tb-left"><span class="tb-mark" aria-hidden="true">◆</span><b id="tb-site">Site</b><span id="tb-role" class="pill"></span></div>
+  <div class="tb-mid">
+   <label class="sr" for="page-select">Page</label>
+   <select id="page-select" title="Choose a page to edit"></select>
+   <div class="devices" role="group" aria-label="Preview size">
+    <button class="dev is-on" data-w="390" aria-pressed="true" title="Mobile (390px)">Mobile</button>
+    <button class="dev" data-w="820" aria-pressed="false" title="Tablet (820px)">Tablet</button>
+    <button class="dev" data-w="1366" aria-pressed="false" title="Laptop (1366px)">Laptop</button>
+   </div>
+  </div>
+  <div class="tb-right">
+   <span id="save-state" class="tiny muted">Draft saved</span>
+   <a id="view-live" class="a-btn" target="_blank" rel="noopener">View live</a>
+   <button id="open-publish" class="a-btn primary">Publish</button>
+   <button id="logout" class="a-btn ghost" title="Sign out">Sign out</button>
+  </div>
+ </header>
+ <div class="work">
+  <aside class="side">
+   <nav class="tabs" role="tablist" aria-label="Editor panels">
+    <button role="tab" data-tab="edit" aria-selected="true">Edit</button>
+    <button role="tab" data-tab="sections" aria-selected="false">Sections</button>
+    <button role="tab" data-tab="business" aria-selected="false">Business</button>
+    <button role="tab" data-tab="theme" aria-selected="false">Theme</button>
+    <button role="tab" data-tab="media" aria-selected="false">Media</button>
+    <button role="tab" data-tab="pages" aria-selected="false">Pages</button>
+    <button role="tab" data-tab="publish" aria-selected="false">Publish</button>
+    <button role="tab" data-tab="owner" aria-selected="false" class="owner-only" hidden>Owner</button>
+   </nav>
+
+   <div class="panel" data-panel="edit">
+    <div id="insp-empty" class="empty">
+     <p><b>Click anything on the page to edit it.</b></p>
+     <p class="muted">Dashed outlines show what you can change: text, images and videos. Type directly on the page or use the fields that appear here.</p>
+    </div>
+    <div id="insp" hidden>
+     <p class="eyebrow" id="insp-kind">Text</p>
+     <p class="tiny muted">Section: <code id="insp-sec"></code></p>
+     <div class="undo-row"><button class="a-btn sm" id="insp-undo">↶ Undo</button><button class="a-btn sm" id="insp-redo">↷ Redo</button><span class="tiny muted" id="insp-hist"></span></div>
+     <div id="insp-text" hidden>
+      <label for="insp-textarea">Text</label>
+      <textarea id="insp-textarea" rows="5" maxlength="4000"></textarea>
+     </div>
+     <div id="insp-img" hidden></div>
+     <div id="insp-yt" hidden>
+      <label for="insp-yt-url">YouTube link</label>
+      <input id="insp-yt-url" placeholder="https://www.youtube.com/watch?v=…">
+      <p class="tiny muted">Paste a YouTube link to show a video testimonial here.</p>
+     </div>
+     <label class="check sec-toggle"><input type="checkbox" id="insp-sec-visible" checked> Show this section</label>
+    </div>
+   </div>
+
+   <div class="panel" data-panel="sections" hidden>
+    <p class="muted">Turn sections on or off on this page. Each section keeps its own undo and redo (up to 3 steps).</p>
+    <ul id="sec-list" class="list"></ul>
+   </div>
+
+   <div class="panel" data-panel="business" hidden>
+    <div class="undo-row"><button class="a-btn sm" data-undo="business">↶ Undo</button><button class="a-btn sm" data-redo="business">↷ Redo</button></div>
+    <form id="biz-form" class="fields"></form>
+   </div>
+
+   <div class="panel" data-panel="theme" hidden>
+    <div class="undo-row"><button class="a-btn sm" data-undo="theme">↶ Undo</button><button class="a-btn sm" data-redo="theme">↷ Redo</button></div>
+    <label for="th-preset">Colour theme</label>
+    <select id="th-preset"></select>
+    <div id="th-colors" class="colors"></div>
+    <label for="th-head">Heading font</label><select id="th-head"></select>
+    <label for="th-body">Body font</label><select id="th-body"></select>
+    <p id="th-sample" class="sample"><span class="s-h">Aa Heading</span><span class="s-b">Body text sample</span></p>
+    <p id="th-contrast" class="tiny"></p>
+    <button class="a-btn ghost sm" id="th-reset">Reset to theme defaults</button>
+   </div>
+
+   <div class="panel" data-panel="media" hidden>
+    <h2 class="p-h">Media allowance</h2>
+    <div id="quota"></div>
+    <p class="tiny muted">Each website includes 200 images, 30 videos and 1 GB. Extra media is billed separately; contact your website provider to add more.</p>
+    <h2 class="p-h">Upload rules</h2>
+    <ul class="rules">
+     <li>Images: JPG, PNG or WebP up to 4 MB. They are converted to WebP at the exact size the slot needs.</li>
+     <li>Each picture slot has separate files for mobile, tablet and laptop. The editor shows the exact size for each.</li>
+     <li>Videos: MP4 (H.264) up to 50 MB, matching the slot's shape (16:9 laptop, 3:4 tablet, 9:16 mobile).</li>
+    </ul>
+    <h2 class="p-h">Uploaded files</h2>
+    <ul id="media-list" class="list small"></ul>
+   </div>
+
+   <div class="panel" data-panel="pages" hidden>
+    <p class="muted">Open any page in the editor. <span class="owner-only" hidden>As owner you can also choose which pages appear in this customer's menu.</span></p>
+    <div class="owner-only" hidden>
+     <div class="undo-row"><button class="a-btn sm" data-undo="pages">↶ Undo</button><button class="a-btn sm" data-redo="pages">↷ Redo</button>
+     <button class="a-btn sm" id="pg-all">Show all</button><button class="a-btn sm" id="pg-none">Hide all</button></div>
+    </div>
+    <div id="page-list"></div>
+   </div>
+
+   <div class="panel" data-panel="publish" hidden>
+    <h2 class="p-h">Publish to the live website</h2>
+    <p class="muted">Publishing saves your changes and new media to the website's GitHub repository. The live site updates in about a minute.</p>
+    <form id="gh-form" class="fields" autocomplete="off">
+     <label for="gh-owner">GitHub account</label><input id="gh-owner" required placeholder="your-github-username" spellcheck="false">
+     <label for="gh-repo">Repository</label><input id="gh-repo" required placeholder="kaveri-interiors" spellcheck="false">
+     <label for="gh-branch">Branch</label><input id="gh-branch" value="main" required spellcheck="false">
+     <label for="gh-token">Publishing key (GitHub token)</label><input id="gh-token" type="password" required spellcheck="false" placeholder="github_pat_…">
+     <label class="check"><input type="checkbox" id="gh-remember"> Remember the key on this device</label>
+     <p id="pub-summary" class="tiny muted"></p>
+     <p id="pub-status" role="status" class="tiny"></p>
+     <button class="a-btn primary wide" type="submit" id="pub-go">Publish changes</button>
+    </form>
+    <h2 class="p-h">Backup</h2>
+    <div class="row"><button class="a-btn sm" id="exp">Download changes (.json)</button><label class="a-btn sm file-btn">Import .json<input type="file" id="imp" accept="application/json"></label></div>
+    <button class="a-btn ghost sm danger" id="discard">Discard unpublished changes</button>
+   </div>
+
+   <div class="panel owner-only" data-panel="owner" hidden>
+    <h2 class="p-h">Password hash for tenants.xlsx</h2>
+    <p class="muted">Type a customer's website ID and a new password, then paste the hash into the admin_password_hash column.</p>
+    <label for="o-slug">Website ID</label><input id="o-slug" spellcheck="false">
+    <label for="o-pass">New password</label><input id="o-pass" type="text" spellcheck="false">
+    <button class="a-btn sm" id="o-gen">Generate hash</button>
+    <output id="o-out" class="hash"></output>
+    <h2 class="p-h">Owner password</h2>
+    <p class="muted">Use website ID <b>owner</b> above to generate a new owner hash, then replace <code>ownerHash</code> in assets/js/site-config.js.</p>
+   </div>
+  </aside>
+  <main class="stage">
+   <div class="canvas" id="canvas"><iframe id="frame" title="Website preview"></iframe></div>
+  </main>
+ </div>
+ <div id="toast" class="toast" role="status" hidden></div>
+</div>
+<script src="../assets/js/site-config.js"></script>
+<script src="../data/tenants.js"></script>
+<script src="../data/pages.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,884 @@
+{
+ "home-interior": [
+  {
+   "slug": "home-interior-design",
+   "name": "Home Interior",
+   "summary": "End-to-end home interiors planned around how your family actually lives: storage first, then light, then finish.",
+   "features": [
+    "Room-by-room layout planning with furniture zoning",
+    "3D views before any carpentry begins",
+    "Factory-made modules with site finishing",
+    "Single point of contact from design to handover"
+   ],
+   "scope": [
+    "Living, dining and bedrooms",
+    "Modular kitchen and utility",
+    "Wardrobes, lofts and storage",
+    "Lighting, ceiling and paint"
+   ],
+   "image": "living-arched-windows",
+   "gallery": [
+    "living-open-plan",
+    "kitchen-timber-island",
+    "bed-low-timber",
+    "living-arch-mirror"
+   ],
+   "faqs": [
+    {
+     "q": "Do you handle complete homes or single rooms?",
+     "a": "Both. Many clients start with a kitchen or one bedroom and add rooms later; the design language is planned so later rooms match."
+    },
+    {
+     "q": "Can I see the design before work starts?",
+     "a": "Yes. You approve layouts, material boards and 3D views before production is released."
+    }
+   ]
+  },
+  {
+   "slug": "interior-style",
+   "name": "Interior Style",
+   "summary": "Find a style that feels like you: contemporary Indian, warm minimal, Chettinad-inspired, Japandi or classic.",
+   "features": [
+    "Style discovery session with mood boards",
+    "Material and colour palette tailored to your light",
+    "Furniture and decor sourcing guidance",
+    "Consistent style across every room"
+   ],
+   "scope": [
+    "Mood boards and palettes",
+    "Finish and fabric selection",
+    "Decor and art styling",
+    "Styling refresh for existing homes"
+   ],
+   "image": "living-rattan-pendants",
+   "gallery": [
+    "living-boho",
+    "living-terracotta-rug",
+    "bed-black-wall",
+    "living-fireplace-shelves"
+   ],
+   "faqs": [
+    {
+     "q": "What if my family likes different styles?",
+     "a": "We build a shared palette first, then give each room a personality within it so the home still feels connected."
+    }
+   ]
+  },
+  {
+   "slug": "wardrobes-and-loft",
+   "name": "Wardrobes And Loft",
+   "summary": "Wardrobes and lofts that use every centimetre up to the ceiling, with fittings planned around your clothes.",
+   "features": [
+    "Sliding, hinged and walk-in wardrobe options",
+    "Loft storage for seasonal and festival items",
+    "Internal fittings: drawers, trouser pullouts, saree racks",
+    "Moisture-resistant boards suited to coastal humidity"
+   ],
+   "scope": [
+    "Bedroom wardrobes",
+    "Walk-in dressers",
+    "Loft cabinets",
+    "Kids' storage"
+   ],
+   "image": "bed-tall-unit",
+   "gallery": [
+    "living-shelf-styling",
+    "bed-white-panel",
+    "bed-grey-calm"
+   ],
+   "faqs": [
+    {
+     "q": "Which board do you recommend for wardrobes?",
+     "a": "For humid Tamil Nadu weather we usually recommend BWR plywood or HDHMR with edge-banding on all sides. We'll explain the trade-offs in your quote."
+    }
+   ]
+  },
+  {
+   "slug": "crockery-unit",
+   "name": "Crockery Unit",
+   "summary": "Display and storage for crockery, brass and silverware, designed as a feature of your dining space.",
+   "features": [
+    "Glass-front display with internal lighting",
+    "Closed storage for everyday dinner sets",
+    "Drawers sized for cutlery and serving ware",
+    "Finishes matched to dining table and chairs"
+   ],
+   "scope": [
+    "Wall-mounted crockery units",
+    "Floor-standing sideboards",
+    "Bar and beverage units",
+    "Pooja-cum-display shelves"
+   ],
+   "image": "kitchen-shaker",
+   "gallery": [
+    "dining-green-chairs",
+    "kitchen-open-shelves",
+    "living-sideboard"
+   ],
+   "faqs": [
+    {
+     "q": "Can the crockery unit hold heavy brass vessels?",
+     "a": "Yes. We specify thicker shelves and concealed supports for heavy items and note load limits on the drawing."
+    }
+   ]
+  },
+  {
+   "slug": "living-room-interior",
+   "name": "Living Room Interior",
+   "summary": "Living rooms that work for guests, festivals and quiet evenings, with seating, TV and storage in balance.",
+   "features": [
+    "Seating layout around conversation, not just the TV",
+    "Feature walls in wood, stone or texture",
+    "Layered lighting for evening ambience",
+    "Concealed storage for clutter"
+   ],
+   "scope": [
+    "TV and media walls",
+    "Feature walls and panelling",
+    "Ceiling and lighting",
+    "Furniture and soft furnishing"
+   ],
+   "image": "living-wood-feature",
+   "gallery": [
+    "living-neutral-sofa",
+    "living-blue-sectional",
+    "living-gallery-wall",
+    "living-yellow-chair"
+   ],
+   "faqs": [
+    {
+     "q": "How long does a living room take?",
+     "a": "Most living rooms take 3 to 5 weeks after design sign-off, depending on carpentry and ceiling work."
+    }
+   ]
+  },
+  {
+   "slug": "electrical-and-plumbing-work",
+   "name": "Electrical and Plumbing Work",
+   "summary": "Concealed wiring and plumbing planned with your interior layout, so switches, sockets and outlets land exactly where furniture needs them.",
+   "features": [
+    "Socket and switch plan drawn on the furniture layout",
+    "Load calculation for AC, geyser and kitchen appliances",
+    "Concealed CPVC and UPVC plumbing",
+    "Pressure testing before tiling"
+   ],
+   "scope": [
+    "Rewiring and new points",
+    "Distribution boards and earthing",
+    "Bathroom and kitchen plumbing",
+    "Water purifier and geyser points"
+   ],
+   "image": "electrician",
+   "gallery": [
+    "plumbing-pipes",
+    "bath-tap",
+    "bath-walkin-shower"
+   ],
+   "faqs": [
+    {
+     "q": "Do you work with licensed electricians?",
+     "a": "Yes, all electrical work is carried out by licensed electricians and tested before handover."
+    }
+   ]
+  },
+  {
+   "slug": "bathroom-interior",
+   "name": "Bathroom Interior",
+   "summary": "Bathrooms with proper slopes, dry and wet zones, and vanities that stay good-looking in daily use.",
+   "features": [
+    "Waterproofing before any tile goes down",
+    "Wet and dry zoning with glass partitions",
+    "Wall-hung fittings for easy cleaning",
+    "Anti-skid flooring and good ventilation"
+   ],
+   "scope": [
+    "Vanity and mirror cabinets",
+    "Shower partitions",
+    "Tiles and fittings selection",
+    "Exhaust and lighting"
+   ],
+   "image": "bath-freestanding-tub",
+   "gallery": [
+    "bath-marble-vanity",
+    "bath-black-basin",
+    "bath-wood-vanity",
+    "bath-floating-vanity"
+   ],
+   "faqs": [
+    {
+     "q": "Can you redo a bathroom without breaking the floor?",
+     "a": "Sometimes. We assess the existing slope and waterproofing on site first and recommend the safer option."
+    }
+   ]
+  },
+  {
+   "slug": "wallpaper-design",
+   "name": "WallPaper Design",
+   "summary": "Wallpapers and wall coverings chosen for Indian conditions: washable, humidity-tolerant and correctly installed.",
+   "features": [
+    "Curated catalogues for every room",
+    "Custom-printed murals to your size",
+    "Wall preparation and primer before install",
+    "Washable vinyl options for kids' rooms"
+   ],
+   "scope": [
+    "Feature walls",
+    "Bedroom and kids' rooms",
+    "Custom murals",
+    "Office and reception walls"
+   ],
+   "image": "living-teal-wall",
+   "gallery": [
+    "living-green-wall",
+    "living-blue-wall",
+    "living-gallery-frames"
+   ],
+   "faqs": [
+    {
+     "q": "Will wallpaper peel in humid weather?",
+     "a": "Not when walls are dry and primed. We check wall moisture before installation and recommend suitable adhesives."
+    }
+   ]
+  },
+  {
+   "slug": "modular-kitchen-design",
+   "name": "Modular Kitchen Design",
+   "summary": "Modular kitchens planned around Indian cooking: tall storage, a proper chimney, and a work triangle that suits your routine.",
+   "features": [
+    "L, U, parallel and island layouts",
+    "Soft-close hardware and tandem drawers",
+    "Quartz, granite or solid-surface counters",
+    "Chimney, hob and built-in appliance planning"
+   ],
+   "scope": [
+    "Kitchen cabinets and tall units",
+    "Countertops and backsplash",
+    "Utility and dry kitchen",
+    "Appliance integration"
+   ],
+   "image": "kitchen-timber-island",
+   "gallery": [
+    "kitchen-white-island",
+    "kitchen-marble-island",
+    "kitchen-blue-gloss",
+    "kitchen-quartz-counter"
+   ],
+   "faqs": [
+    {
+     "q": "What is the right counter height?",
+     "a": "Standard is around 850-900 mm, but we adjust it to the height of the person who cooks most."
+    },
+    {
+     "q": "Is acrylic or laminate better?",
+     "a": "Laminate is durable and budget-friendly; acrylic gives a high-gloss finish. We show both samples before you decide."
+    }
+   ]
+  },
+  {
+   "slug": "tv-unit",
+   "name": "TV Unit",
+   "summary": "TV units that hide cables, set-top boxes and speakers, and give your living room a calm focal point.",
+   "features": [
+    "Concealed cable paths and ventilation",
+    "Floating consoles for easy cleaning",
+    "Panelling in wood, fluted or stone finish",
+    "Display niches with soft lighting"
+   ],
+   "scope": [
+    "Wall-mounted TV panels",
+    "Floor consoles",
+    "Media and speaker storage",
+    "Bedroom TV units"
+   ],
+   "image": "living-tv-wall",
+   "gallery": [
+    "tv-floating-shelves",
+    "living-coffered-ceiling",
+    "living-fireplace-shelves"
+   ],
+   "faqs": [
+    {
+     "q": "Can you hide all the wires?",
+     "a": "Yes, if planned before wall finishing. We add conduits and a service opening so cables stay accessible."
+    }
+   ]
+  },
+  {
+   "slug": "outdoor-utility-area-space-planning",
+   "name": "Outdoor Utility Area Space Planning",
+   "summary": "Utility, balcony and outdoor areas planned for washing, drying, storage and relaxing.",
+   "features": [
+    "Washing machine and sink zoning",
+    "Ceiling-mounted drying solutions",
+    "Weatherproof storage cabinets",
+    "Balcony seating and planter design"
+   ],
+   "scope": [
+    "Utility areas",
+    "Balconies and terraces",
+    "Garden seating",
+    "Outdoor lighting"
+   ],
+   "image": "ext-glass-pool",
+   "gallery": [
+    "ext-garden-modern",
+    "ext-dusk-courtyard",
+    "ext-timber-house"
+   ],
+   "faqs": [
+    {
+     "q": "Which materials survive outdoors?",
+     "a": "We recommend marine plywood with exterior laminate, aluminium, or stainless steel, depending on exposure to rain and sun."
+    }
+   ]
+  },
+  {
+   "slug": "dining-room-interior",
+   "name": "Dining Room Interior",
+   "summary": "Dining spaces sized for family meals and festival gatherings, with lighting and storage close at hand.",
+   "features": [
+    "Table sizing for your family and guests",
+    "Statement lighting above the table",
+    "Crockery and serving storage nearby",
+    "Durable, easy-clean finishes"
+   ],
+   "scope": [
+    "Dining furniture",
+    "Pendant lighting",
+    "Crockery storage",
+    "Wall treatments"
+   ],
+   "image": "dining-green-chairs",
+   "gallery": [
+    "dining-garden-view",
+    "dining-open-plan",
+    "kitchen-shaker"
+   ],
+   "faqs": [
+    {
+     "q": "What size dining table do I need?",
+     "a": "Allow about 60 cm of table edge per person and at least 90 cm clearance around the table for chairs."
+    }
+   ]
+  },
+  {
+   "slug": "bed-room-interior",
+   "name": "Bed Room Interior",
+   "summary": "Bedrooms designed for rest: soft lighting, clutter-free storage and headboards that make the room.",
+   "features": [
+    "Upholstered or panelled headboards",
+    "Wardrobes integrated with the room design",
+    "Bedside lighting and switches within reach",
+    "Blackout curtains and acoustic comfort"
+   ],
+   "scope": [
+    "Master bedrooms",
+    "Kids' and teen rooms",
+    "Guest rooms",
+    "Study corners"
+   ],
+   "image": "bed-panel-headboard",
+   "gallery": [
+    "bed-tufted",
+    "bed-round-mirror",
+    "bed-botanical",
+    "bed-chandelier"
+   ],
+   "faqs": [
+    {
+     "q": "Can you design for a small bedroom?",
+     "a": "Yes. Hydraulic storage beds, sliding wardrobes and wall-mounted study tables make small rooms work hard."
+    }
+   ]
+  },
+  {
+   "slug": "indoor-space-planning",
+   "name": "Indoor Space Planning",
+   "summary": "Space planning that fixes the layout before money is spent on finishes.",
+   "features": [
+    "Measured drawings of your space",
+    "Furniture layout options with circulation",
+    "Vastu-aware planning on request",
+    "Storage audit and zoning"
+   ],
+   "scope": [
+    "Apartment layouts",
+    "Villa planning",
+    "Work-from-home corners",
+    "Renovation planning"
+   ],
+   "image": "plans-drafting",
+   "gallery": [
+    "study-green",
+    "living-open-plan",
+    "dining-open-plan",
+    "plans-desk"
+   ],
+   "faqs": [
+    {
+     "q": "Is space planning useful if I only want furniture?",
+     "a": "Yes. A good layout often means you need less furniture, and what you buy fits properly."
+    }
+   ]
+  },
+  {
+   "slug": "home-painting-services",
+   "name": "Home Painting Services",
+   "summary": "Interior and exterior painting with proper surface preparation, clean edges and protected furniture.",
+   "features": [
+    "Putty, sanding and primer preparation",
+    "Colour consultation with sample patches",
+    "Low-VOC and washable emulsions",
+    "Textures, stencils and accent walls"
+   ],
+   "scope": [
+    "Interior repainting",
+    "Exterior weatherproof paints",
+    "Texture and accent walls",
+    "Wood polish and enamel"
+   ],
+   "image": "paint-roller",
+   "gallery": [
+    "living-blue-wall",
+    "living-teal-wall",
+    "bed-white-panel"
+   ],
+   "faqs": [
+    {
+     "q": "Do you move and cover furniture?",
+     "a": "Yes. We cover floors and furniture and clean up after each day's work."
+    }
+   ]
+  }
+ ],
+ "office-interior": [
+  {
+   "slug": "glazing-cladding",
+   "name": "Glazing Cladding",
+   "summary": "Glass and panel cladding for facades and interiors for offices",
+   "features": [
+    "Structural and semi-unitised glazing",
+    "ACP, HPL and stone cladding",
+    "Thermal and solar-control glass options",
+    "Weather sealing and drainage detailing"
+   ],
+   "image": "facade-glass",
+   "gallery": [
+    "towers-glass",
+    "ext-cladding",
+    "office-panorama"
+   ]
+  },
+  {
+   "slug": "false-ceiling",
+   "name": "False Ceiling",
+   "summary": "Gypsum, grid and baffle ceilings that hide services and shape light for offices",
+   "features": [
+    "Gypsum and POP ceilings with cove lighting",
+    "Mineral fibre grid ceilings for easy access",
+    "Metal baffle and open-cell ceilings",
+    "Acoustic ceilings for meeting rooms"
+   ],
+   "image": "living-coffered-ceiling",
+   "gallery": [
+    "office-mixed-ceiling",
+    "pendant-minimal",
+    "office-open-plan"
+   ]
+  },
+  {
+   "slug": "flooring-designs",
+   "name": "Flooring Designs",
+   "summary": "Durable floors chosen for footfall, maintenance and acoustics for offices",
+   "features": [
+    "Vitrified tiles, granite and marble",
+    "Engineered wood and SPC/LVT planks",
+    "Carpet tiles for open offices",
+    "Epoxy and anti-static floors"
+   ],
+   "image": "floor-wide-plank",
+   "gallery": [
+    "floor-oak-room",
+    "floor-chair-oak",
+    "office-glazed-desk"
+   ]
+  },
+  {
+   "slug": "cctv",
+   "name": "CCTV",
+   "summary": "IP camera systems with planned coverage and secure recording for offices",
+   "features": [
+    "Site survey and camera coverage plan",
+    "IP cameras with night vision",
+    "NVR recording with remote viewing",
+    "Annual maintenance options"
+   ],
+   "image": "cctv-cameras",
+   "gallery": [
+    "server-rack",
+    "office-open-plan"
+   ]
+  },
+  {
+   "slug": "access-control-system",
+   "name": "Access Control System",
+   "summary": "Card, biometric and app-based access for doors and zones for offices",
+   "features": [
+    "RFID card and biometric readers",
+    "Electromagnetic and electric strike locks",
+    "Visitor management integration",
+    "Attendance and audit reports"
+   ],
+   "image": "smart-lock",
+   "gallery": [
+    "digital-lock",
+    "office-glass-corridor"
+   ]
+  },
+  {
+   "slug": "hvac-works",
+   "name": "HAVC Works",
+   "summary": "Air-conditioning and ventilation sized to occupancy and heat load for offices",
+   "features": [
+    "Heat-load calculation per zone",
+    "VRV/VRF and ductable split systems",
+    "Fresh-air and exhaust ventilation",
+    "Ducting coordinated with the ceiling design"
+   ],
+   "image": "office-ducts",
+   "gallery": [
+    "office-industrial",
+    "office-mixed-ceiling"
+   ]
+  },
+  {
+   "slug": "door-system",
+   "name": "Door System",
+   "summary": "Glass, timber, fire-rated and automatic door systems for offices",
+   "features": [
+    "Frameless glass doors with patch fittings",
+    "Flush and laminated timber doors",
+    "Fire-rated doors where required",
+    "Automatic sliding entrance doors"
+   ],
+   "image": "office-glass-corridor",
+   "gallery": [
+    "office-glass-cabins",
+    "smart-lock"
+   ]
+  },
+  {
+   "slug": "cabin-and-partitions",
+   "name": "Cabin And Partitions",
+   "summary": "Glass and drywall partitions for cabins and meeting rooms for offices",
+   "features": [
+    "Full-height glass partitions",
+    "Acoustic drywall partitions",
+    "Frosted film and privacy graphics",
+    "Integrated blinds and doors"
+   ],
+   "image": "office-glass-cabins",
+   "gallery": [
+    "office-glass-corridor",
+    "office-panorama"
+   ]
+  },
+  {
+   "slug": "wall-designs",
+   "name": "Wall Designs",
+   "summary": "Feature walls, panelling and branding walls with character for offices",
+   "features": [
+    "Fluted and slatted wood panelling",
+    "Acoustic fabric panels",
+    "Brand and reception walls",
+    "Textured paints and wall coverings"
+   ],
+   "image": "living-gallery-wall",
+   "gallery": [
+    "living-gallery-frames",
+    "tv-floating-shelves",
+    "living-sideboard"
+   ]
+  },
+  {
+   "slug": "fire-and-safety",
+   "name": "Fire and Safety",
+   "summary": "Fire detection, alarm and suppression coordinated with your interior for offices",
+   "features": [
+    "Smoke and heat detectors",
+    "Addressable fire alarm panels",
+    "Sprinkler coordination with ceilings",
+    "Extinguishers, signage and exit lighting"
+   ],
+   "image": "office-ducts",
+   "gallery": [
+    "office-open-plan",
+    "office-industrial"
+   ]
+  },
+  {
+   "slug": "lights-works",
+   "name": "Lights Works",
+   "summary": "Lighting design that balances task light, mood and energy use for offices",
+   "features": [
+    "Lighting layout with lux levels",
+    "LED panels, downlights and profiles",
+    "Decorative pendants and wall lights",
+    "Dimming and smart lighting controls"
+   ],
+   "image": "pendant-teal",
+   "gallery": [
+    "lamp-tripod",
+    "pendant-minimal",
+    "office-coworking"
+   ]
+  },
+  {
+   "slug": "network-control",
+   "name": "Network Control",
+   "summary": "Structured cabling and network racks done neatly and labelled for offices",
+   "features": [
+    "Cat6/Cat6A structured cabling",
+    "Racks, patch panels and labelling",
+    "Wi-Fi access point planning",
+    "Testing and documentation"
+   ],
+   "image": "network-patch",
+   "gallery": [
+    "server-rack",
+    "office-glazed-desk"
+   ]
+  },
+  {
+   "slug": "video-conferencing-works",
+   "name": "Video Conferencing Works",
+   "summary": "Meeting rooms set up for clear video calls for offices",
+   "features": [
+    "Room acoustics and camera placement",
+    "Display, camera and speaker integration",
+    "Cable management in tables and walls",
+    "One-touch meeting room controls"
+   ],
+   "image": "office-boardroom",
+   "gallery": [
+    "office-meeting-laptops",
+    "office-video-call"
+   ]
+  }
+ ],
+ "commercial-interior": [
+  {
+   "slug": "glazing-cladding",
+   "name": "Glazing Cladding",
+   "summary": "Glass and panel cladding for facades and interiors for commercial spaces",
+   "features": [
+    "Structural and semi-unitised glazing",
+    "ACP, HPL and stone cladding",
+    "Thermal and solar-control glass options",
+    "Weather sealing and drainage detailing"
+   ],
+   "image": "facade-glass",
+   "gallery": [
+    "towers-glass",
+    "ext-cladding",
+    "office-panorama"
+   ]
+  },
+  {
+   "slug": "false-ceiling",
+   "name": "False Ceiling",
+   "summary": "Gypsum, grid and baffle ceilings that hide services and shape light for commercial spaces",
+   "features": [
+    "Gypsum and POP ceilings with cove lighting",
+    "Mineral fibre grid ceilings for easy access",
+    "Metal baffle and open-cell ceilings",
+    "Acoustic ceilings for meeting rooms"
+   ],
+   "image": "living-coffered-ceiling",
+   "gallery": [
+    "office-mixed-ceiling",
+    "pendant-minimal",
+    "office-open-plan"
+   ]
+  },
+  {
+   "slug": "flooring-designs",
+   "name": "Flooring Designs",
+   "summary": "Durable floors chosen for footfall, maintenance and acoustics for commercial spaces",
+   "features": [
+    "Vitrified tiles, granite and marble",
+    "Engineered wood and SPC/LVT planks",
+    "Carpet tiles for open offices",
+    "Epoxy and anti-static floors"
+   ],
+   "image": "floor-wide-plank",
+   "gallery": [
+    "floor-oak-room",
+    "floor-chair-oak",
+    "office-glazed-desk"
+   ]
+  },
+  {
+   "slug": "cctv",
+   "name": "CCTV",
+   "summary": "IP camera systems with planned coverage and secure recording for commercial spaces",
+   "features": [
+    "Site survey and camera coverage plan",
+    "IP cameras with night vision",
+    "NVR recording with remote viewing",
+    "Annual maintenance options"
+   ],
+   "image": "cctv-cameras",
+   "gallery": [
+    "server-rack",
+    "office-open-plan"
+   ]
+  },
+  {
+   "slug": "access-control-system",
+   "name": "Access Control System",
+   "summary": "Card, biometric and app-based access for doors and zones for commercial spaces",
+   "features": [
+    "RFID card and biometric readers",
+    "Electromagnetic and electric strike locks",
+    "Visitor management integration",
+    "Attendance and audit reports"
+   ],
+   "image": "smart-lock",
+   "gallery": [
+    "digital-lock",
+    "office-glass-corridor"
+   ]
+  },
+  {
+   "slug": "hvac-works",
+   "name": "HAVC Works",
+   "summary": "Air-conditioning and ventilation sized to occupancy and heat load for commercial spaces",
+   "features": [
+    "Heat-load calculation per zone",
+    "VRV/VRF and ductable split systems",
+    "Fresh-air and exhaust ventilation",
+    "Ducting coordinated with the ceiling design"
+   ],
+   "image": "office-ducts",
+   "gallery": [
+    "office-industrial",
+    "office-mixed-ceiling"
+   ]
+  },
+  {
+   "slug": "door-system",
+   "name": "Door System",
+   "summary": "Glass, timber, fire-rated and automatic door systems for commercial spaces",
+   "features": [
+    "Frameless glass doors with patch fittings",
+    "Flush and laminated timber doors",
+    "Fire-rated doors where required",
+    "Automatic sliding entrance doors"
+   ],
+   "image": "office-glass-corridor",
+   "gallery": [
+    "office-glass-cabins",
+    "smart-lock"
+   ]
+  },
+  {
+   "slug": "cabin-and-partitions",
+   "name": "Cabin And Partitions",
+   "summary": "Glass and drywall partitions for cabins and meeting rooms for commercial spaces",
+   "features": [
+    "Full-height glass partitions",
+    "Acoustic drywall partitions",
+    "Frosted film and privacy graphics",
+    "Integrated blinds and doors"
+   ],
+   "image": "office-glass-cabins",
+   "gallery": [
+    "office-glass-corridor",
+    "office-panorama"
+   ]
+  },
+  {
+   "slug": "wall-designs",
+   "name": "Wall Designs",
+   "summary": "Feature walls, panelling and branding walls with character for commercial spaces",
+   "features": [
+    "Fluted and slatted wood panelling",
+    "Acoustic fabric panels",
+    "Brand and reception walls",
+    "Textured paints and wall coverings"
+   ],
+   "image": "living-gallery-wall",
+   "gallery": [
+    "living-gallery-frames",
+    "tv-floating-shelves",
+    "living-sideboard"
+   ]
+  },
+  {
+   "slug": "fire-and-safety",
+   "name": "Fire and Safety",
+   "summary": "Fire detection, alarm and suppression coordinated with your interior for commercial spaces",
+   "features": [
+    "Smoke and heat detectors",
+    "Addressable fire alarm panels",
+    "Sprinkler coordination with ceilings",
+    "Extinguishers, signage and exit lighting"
+   ],
+   "image": "office-ducts",
+   "gallery": [
+    "office-open-plan",
+    "office-industrial"
+   ]
+  },
+  {
+   "slug": "lights-works",
+   "name": "Lights Works",
+   "summary": "Lighting design that balances task light, mood and energy use for commercial spaces",
+   "features": [
+    "Lighting layout with lux levels",
+    "LED panels, downlights and profiles",
+    "Decorative pendants and wall lights",
+    "Dimming and smart lighting controls"
+   ],
+   "image": "pendant-teal",
+   "gallery": [
+    "lamp-tripod",
+    "pendant-minimal",
+    "office-coworking"
+   ]
+  },
+  {
+   "slug": "network-control",
+   "name": "Network Control",
+   "summary": "Structured cabling and network racks done neatly and labelled for commercial spaces",
+   "features": [
+    "Cat6/Cat6A structured cabling",
+    "Racks, patch panels and labelling",
+    "Wi-Fi access point planning",
+    "Testing and documentation"
+   ],
+   "image": "network-patch",
+   "gallery": [
+    "server-rack",
+    "office-glazed-desk"
+   ]
+  },
+  {
+   "slug": "video-conferencing-works",
+   "name": "Video Conferencing Works",
+   "summary": "Meeting rooms set up for clear video calls for commercial spaces",
+   "features": [
+    "Room acoustics and camera placement",
+    "Display, camera and speaker integration",
+    "Cable management in tables and walls",
+    "One-touch meeting room controls"
+   ],
+   "image": "office-boardroom",
+   "gallery": [
+    "office-meeting-laptops",
+    "office-video-call"
+   ]
+  }
+ ]
+}
